@@ -12,7 +12,7 @@ All work is tracked as **GitHub Issues**.
 ## 2. Clone and branch
 - Clone the repository directly (no fork needed).
 - Create your working branch **from `dev`**, using a descriptive name (e.g. `fix/issue-123-login-bug`).
-- Note: the default branch across our repositories is `prod`. Do not branch from or raise pull requests against `prod` — all work branches from and targets `dev`.
+- Note: the default branch across our repositories is `main`. Do not branch from or raise pull requests against `main` — all work branches from and targets `dev`.
 
 ## 3. Keep your branch up to date
 Before opening a pull request — and again if time has passed before it's merged — update your branch with the latest `dev`:
@@ -23,16 +23,15 @@ git pull origin dev
 Resolve any conflicts locally and push the updated branch.
 
 ## 4. Open a pull request
-- Target the **`dev`** branch of the repository. Do not raise pull requests against `prod`.
+- Target the **`dev`** branch of the repository. Do not raise pull requests against `main`.
 - Reference the issue your PR addresses (e.g. `Closes #123`).
 - Fill out the PR template checklist completely.
 - Assign one of the following as reviewer: [@BitByNIK](https://github.com/BitByNIK), [@Phaneesh-Katti](https://github.com/Phaneesh-Katti), [@nytrixis](https://github.com/nytrixis), [@sjoshicerify](https://github.com/sjoshicerify).
 
 ## 5. Review and merge
-- **Update the project board:** As soon as you open a pull request, move the corresponding issue to the **"In Review"** column on the project board (do not mark it as closed/done yet).
 - Address review feedback with additional commits to the same branch.
 - Once approved, a reviewer will merge the pull request, which will automatically close the issue and mark it as done.
-- Only the reviewers listed above have merge permissions; contributors should not attempt to merge their own PRs directly to `dev` or `prod`.
+- Only the reviewers listed above have merge permissions; contributors should not attempt to merge their own PRs directly to `dev` or `main`.
 
 ## Questions?
 If anything here is unclear, open an issue or reach out via [support@cerify.ai](mailto:support@cerify.ai).
