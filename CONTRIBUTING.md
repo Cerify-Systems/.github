@@ -4,10 +4,9 @@ Thanks for your interest in contributing. This document outlines how work gets p
 ## Access model
 All collaborators have **write access** to repositories. To contribute, clone the relevant repository directly and push branches to it — no need to fork. Only designated reviewers listed below have merge access to the main branches.
 
-## 1. Find or create a task
-All work is tracked as **GitHub Issues**, organized on our [project board](https://github.com/orgs/Cerify-Systems/projects/3).
-- Check the board first for an existing, unassigned issue matching the work you want to do.
-- **If no matching issue exists, create one before starting any work.** Describe the problem or feature clearly so it can be tracked and assigned.
+## 1. Create or take up an issue
+All work is tracked as **GitHub Issues**.
+- Take up an existing, unassigned issue, or create a new one describing the work you want to do.
 - Get the issue assigned to you before starting, to avoid duplicate effort.
 
 ## 2. Clone and branch
@@ -27,7 +26,7 @@ Resolve any conflicts locally and push the updated branch.
 - Target the **`dev`** branch of the repository. Do not raise pull requests against `prod`.
 - Reference the issue your PR addresses (e.g. `Closes #123`).
 - Fill out the PR template checklist completely.
-- Assign one of the following as reviewer: [@BitByNIK](https://github.com/BitByNIK), [@Phaneesh-Katti](https://github.com/Phaneesh-Katti), [@nytrixis](https://github.com/nytrixis), [@subodhvsharma](https://github.com/subodhvsharma).
+- Assign one of the following as reviewer: [@BitByNIK](https://github.com/BitByNIK), [@Phaneesh-Katti](https://github.com/Phaneesh-Katti), [@nytrixis](https://github.com/nytrixis), [@sjoshicerify](https://github.com/sjoshicerify).
 
 ## 5. Review and merge
 - **Update the project board:** As soon as you open a pull request, move the corresponding issue to the **"In Review"** column on the project board (do not mark it as closed/done yet).
