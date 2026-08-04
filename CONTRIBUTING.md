@@ -26,7 +26,7 @@ Resolve any conflicts locally and push the updated branch.
 - Target the **`dev`** branch of the repository. Do not raise pull requests against `main`.
 - Reference the issue your PR addresses (e.g. `Closes #123`).
 - Fill out the PR template checklist completely.
-- Assign one of the following as reviewer: [@BitByNIK](https://github.com/BitByNIK), [@Phaneesh-Katti](https://github.com/Phaneesh-Katti), [@nytrixis](https://github.com/nytrixis), [@sjoshicerify](https://github.com/sjoshicerify).
+- Assign one of the following as reviewer: [@sys-418](https://github.com/sys-418), [@prkcerify](https://github.com/prkcerify), [@nandini-cerify](https://github.com/nandini-cerify), [@sjoshicerify](https://github.com/sjoshicerify).
 
 ## 5. Review and merge
 - Address review feedback with additional commits to the same branch.
