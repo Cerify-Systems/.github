@@ -26,7 +26,7 @@ body:
         - [ ] ...
         - [ ] ...
     validations:
-      required: true
+      required: false
   - type: textarea
     id: non_goals
     attributes:
