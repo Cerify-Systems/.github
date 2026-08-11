@@ -1,0 +1,29 @@
+name: Task / quick note
+description: A scoped task, an epic tracking child issues, a build log for work already done, or anything too small to need Problem/Proposal.
+title: ""
+labels: []
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What needs doing, or what was done. Plain notes, a checklist, child-issue links, an external design doc — whatever fits.
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      description: Links to code, docs, related issues, external design docs.
+    validations:
+      required: false
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - P0 (build first)
+        - P1 (near-term)
+        - P2 (documented, deferred)
+    validations:
+      required: false
